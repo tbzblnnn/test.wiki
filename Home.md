@@ -18,3 +18,13 @@ Welcome to the test wiki!
 ![Background3](https://github.com/tbzblnnn/test/assets/168313656/debbeecb-8e1d-4ce6-8ca3-1a5154c4e38d)
 ![Background4](https://github.com/tbzblnnn/test/assets/168313656/fc9aff7c-556a-4473-8fd2-c43b5adcc6e0)
 ![Background5](https://github.com/tbzblnnn/test/assets/168313656/bfe26933-5d91-443c-a62b-1571fd4307c8)
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    grid-gap: 10px;
+}
+.image-grid img {
+    width: 100%;
+    height: auto;
+}
